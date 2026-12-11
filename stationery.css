@@ -1,0 +1,48 @@
+/* Decorative scans sit outside the artwork. Original images are kept intact. */
+:root{--paper:#fffcf8;--ink:#433b43;--body:#5a5058;--link:#8e5c73;--pink:#e6c8d3;--iris:#e6dce7}
+body{background:#f6eff1}
+.hero{position:relative;isolation:isolate;background:var(--paper);overflow:hidden;max-width:1120px;min-height:660px;padding:70px 70px 80px;gap:70px}
+.hero-pearls{position:absolute;z-index:-1;left:-70px;top:-15px;width:440px;height:180px;background:url("decor/pearl-drape.jpg") left top/440px auto no-repeat;mix-blend-mode:multiply;opacity:.78;pointer-events:none}
+.author .running{letter-spacing:.06em}
+.author h1{margin-top:24px;font-size:clamp(65px,7.2vw,98px)}
+.author h1 i{color:#876b7b}
+.author p{font-size:14px;letter-spacing:.12em}
+.action.primary{background:#eee1e7;border:1px solid #cfb6c4;border-radius:30px;padding-inline:22px}
+.binding{isolation:isolate;overflow:visible;aspect-ratio:3/4;width:340px;max-width:100%;padding:113px 30px 22px;background:#faf8f6;border-radius:1px 4px 4px 1px;outline:0;box-shadow:-3px 0 0 #e6dce0,-5px 0 0 #f7f1f1,0 10px 26px #5d414116;transform:rotate(2deg);text-align:left;justify-content:flex-start}
+.binding::before{content:"";position:absolute;inset:0 auto 0 0;width:15px;background:linear-gradient(90deg,#d3c3cb80,transparent);pointer-events:none}
+.binding .running{position:relative;z-index:1;font-size:12px}
+.bookname{display:block;font-size:31px;line-height:1.3;letter-spacing:.03em;margin-top:9px}
+.script-line{font-size:28px;margin-top:3px;color:#9e7b8b;transform:none}
+.cover-art{display:block;width:146px;margin:18px 0 22px 20px;padding:6px 6px 14px;background:#fff;transform:rotate(-6deg);box-shadow:0 3px 7px #56465117}
+.cover-art img{width:100%;height:auto}
+.pearl-drape{position:absolute;inset:0 0 auto 0;width:100%;height:105px;background:url("decor/pearl-drape.jpg") left -19px/350px auto no-repeat;mix-blend-mode:multiply;pointer-events:none}
+.pencil-bow{position:absolute;width:150px;height:175px;background:url("decor/pencil-bow.jpg") 50% 53%/300px auto no-repeat;mix-blend-mode:multiply;pointer-events:none}
+.binding .pencil-bow{right:1px;bottom:70px;transform:rotate(8deg)}
+.coverfoot{position:relative;z-index:1;padding-top:10px;font-size:10px;letter-spacing:.01em}
+.contact-bow{right:25px;bottom:55px;width:100px;height:120px;background-size:210px auto}
+.reader{background:#eee5e9}
+.sheet{padding-top:36px}
+.sheet>.running{font-size:11px;letter-spacing:.05em}
+.plate{box-shadow:none;background:transparent;padding:0;margin-top:20px}
+.plate figcaption{font-size:12px;padding-top:12px;letter-spacing:.05em}
+.enlarge img{max-height:480px}
+#work-01 .enlarge img{max-height:520px}
+@media(max-width:760px){
+.hero{padding:90px 24px 54px;gap:38px;min-height:0}
+.hero-pearls{width:280px;height:115px;background-size:280px;left:-30px;top:-6px}
+.author h1{font-size:74px}
+.hero .binding{width:305px}
+.binding{padding-top:100px}
+.cover-art{width:134px;margin-left:7px}
+.binding .pencil-bow{right:-2px;bottom:70px}
+.plate{margin-top:14px}
+.contact-bow{right:18px;bottom:38px}
+}
+@media(prefers-reduced-motion:no-preference){.binding{transition:transform .45s ease}.binding:hover{transform:rotate(0deg) translateY(-4px)}}
+
+.hero{margin-inline:auto}
+.hero-pearls{top:-70px;left:-100px;opacity:.5;height:150px}
+.binding::after{content:"";position:absolute;top:0;bottom:0;left:-19px;width:42px;background:url("decor/lace-trim.png") center top/144px auto repeat-y;pointer-events:none;z-index:-1;opacity:.95}
+@media(max-width:760px){.hero-pearls{top:-55px;left:-80px;height:110px}.binding::after{left:-15px;width:34px;background-size:120px auto}}
+
+.publication .hero,.publication .reader{margin-inline:auto}.contact-bow{position:relative;display:block;right:auto;bottom:auto;margin:15px 0 0 auto}

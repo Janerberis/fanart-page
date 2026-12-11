@@ -1,0 +1,10 @@
+作品：用户提供 design-portfolio.zip，原图保留。
+装饰：用户本轮提供的珍珠与粉色丝带 JPG，以 CSS 混合和窗口裁切展示。
+古董蕾丝：Rawpixel 标注来源 Art Institute of Chicago。
+https://www.rawpixel.com/image/9035019/border
+源图存于 assets/antique-lace.jpg，以 CSS 反相和混合方式作为纸页上的浅色蕾丝纹样展示。
+Pinterest 检索参考：
+https://www.pinterest.com/search/pins/?q=coquette+lace+png
+https://id.pinterest.com/pin/374291419051007065/
+Pinterest 搜索页的公开图片结果读取受限，检索到的部分蕾丝链接指向付费合成图库，最终采用用户提供的装饰与上述博物馆蕾丝图。
+字体：Georgia 与系统宋体、Arial，本地打开无需加载外部字体。
