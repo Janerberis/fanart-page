@@ -8,3 +8,5 @@ https://www.pinterest.com/search/pins/?q=coquette+lace+png
 https://id.pinterest.com/pin/374291419051007065/
 Pinterest 搜索页的公开图片结果读取受限，检索到的部分蕾丝链接指向付费合成图库，最终采用用户提供的装饰与上述博物馆蕾丝图。
 字体：Georgia 与系统宋体、Arial，本地打开无需加载外部字体。
+
+签名水印：用户提供 signature.png，原始透明文件完整保留，使用 CSS 定位原图中的签名区域，作为页角低透明度标记。

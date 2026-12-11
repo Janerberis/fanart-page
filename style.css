@@ -48,3 +48,22 @@ dialog{width:min(96vw,1480px);height:94dvh;max-height:none;max-width:none;paddin
  .work-sheet .verso,.work-sheet#debut .verso{padding:14px 18px 40px}
  .work-sheet .enlarge img{max-height:75svh}
 }
+
+/* The small signature uses the original transparent PNG, framed to its painted area. */
+.wordmark,.cover-byline,.signature,.iri-small{
+ font-family:"Edwardian Script ITC","Snell Roundhand","Bickham Script Pro",Georgia,serif;
+ font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.035em;
+}
+.wordmark{font-size:49px;line-height:1.1;padding:4px 8px 9px 0}
+.cover-byline{font-size:34px;line-height:1.15;margin-bottom:15px}
+.signature{font-size:49px;line-height:1.2}
+.iri-small{font-size:21px;vertical-align:-1px;margin-right:4px}
+.corner-signature{position:absolute;display:block;width:72px;height:70px;overflow:hidden;opacity:.5;pointer-events:none;user-select:none}
+.corner-signature img{position:absolute;width:512px;height:512px;max-width:none;left:-158px;top:-128px}
+.work-sheet .corner-signature{left:18px;bottom:7px;transform:scale(.67);transform-origin:left bottom}
+.contact-details .corner-signature{right:20px;top:20px;transform:scale(.8);transform-origin:right top}
+@media(max-width:760px){
+ .wordmark{font-size:42px}
+ .cover-byline{font-size:32px}
+ .work-sheet .corner-signature{left:10px;bottom:5px;opacity:.42}
+}
